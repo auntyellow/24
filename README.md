@@ -2,7 +2,7 @@
 [24 Game](https://en.wikipedia.org/wiki/24_Game) Solver: gives you all dissimilar solutions. [Try it!](https://www.chess-wizard.com/minigames/24.html)
 
 ## Similar Solutions
-For example, for the card with the numbers 2, 3, 6, Q(12), possible solutions are:
+For example, for the card with the numbers 2, 4, 6, Q(12), possible solutions are:
 
     2 + 4 + 6 + 12 = 24
     4 × 6 ÷ 2 + 12 = 24
@@ -35,7 +35,7 @@ We need a set of all inequivalent expressions involving 4 operands. E.g. `a × b
 
 We listed all expressions by combination of parenthesis skeletons, operand positions and operators. Then we tested each expression with 4 random numbers (and run several times to avoid collision). Equivalent expressions always have same result, and vice versa. Finally, we found out 1,170 (matches with sequence [A140606](http://oeis.org/A140606)) inequivalent expressions.
 
-For 4 different numbers (`a, b, c, d`), we can test each expression to check whether it equals to 24. E.g. `2, 3, 6, 12`, there are `a + b + c + d`, `b × c ÷ a + d` and other 8 expressions match to 24.
+For 4 different numbers (`a, b, c, d`), we can test each expression to check whether it equals to 24. E.g. `2, 4, 6, 12`, there are `a + b + c + d`, `b × c ÷ a + d` and other 8 expressions match to 24.
 
 But this does not work for 4 numbers with 2 same `(a, b, c, c)`, or with `1` (`1, a, b, c`), or with `2`, ... So we must have other sets of inequivalent expressions:
 
@@ -75,13 +75,13 @@ It is hard to implement the above two considerations, because A is similar to C 
     10 + 8 + 4 + 2 = 24
     (10 - 4) × 8 ÷ 2 = 24
     (10 × 4 + 8) ÷ 2 = 24
-    ((10 + 2) × 8 ÷ 4 = 24
+    (10 + 2) × 8 ÷ 4 = 24
     10 × 2 + 8 - 4 = 24
     (10 - 2) × 4 - 8 = 24
     8 × 4 - 10 + 2 = 24
     (8 ÷ 4 + 10) × 2 = 24
     (8 × 2 - 10) × 4 = 24
-    (10 - 8 ÷ 2)) × 4 = 24
+    (10 - 8 ÷ 2) × 4 = 24
     10 × 4 - 8 × 2 = 24
 
 ## Combinations with fractional solution(s) only
